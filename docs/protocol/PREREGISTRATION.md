@@ -1,6 +1,6 @@
 # Pre-registration record
 
-**Status: UNSIGNED DRAFT** (updated 25 November 2026). All seven open decisions are closed. This becomes the
+**Status: UNSIGNED DRAFT** (updated 1 December 2026). All seven open decisions are closed. This becomes the
 pre-registration only when the hashes are
 regenerated and all three signatures are in place. Until then nothing in
 `docs/protocol/` is binding.
@@ -124,7 +124,7 @@ main study exists, so RQ1 and the RQ2 calibration remain blind.
 | `docs/protocol/03_annotation_protocol.md` | `b88a75b4fb94c2583576631e0bbadd3f46fe5b589a5a5e720e8d7c0b04236d40` |
 | `docs/protocol/04_guideline_v1.1_open_conflicts.md` | `f33fca981824aefeb3692d7537fec973fc02cf688cf6eaa05ebf9a93fca9da1e` |
 | `docs/protocol/06_insurance_amendment.md` | `e9e847cceeec7710e161655d653c34844f86573c2a8e9396f485605972da8d3f` |
-| `docs/protocol/07_insurance_records_amendment.md` (A1.1) | `1d32d4d2909672204361b691f331f7ada0e8960356ac03579bf3aa5ced8fd2ae` |
+| `docs/protocol/07_insurance_records_amendment.md` (A1.1; row refreshed 1 Dec 2026: the only edit, on 26 Nov in commit 8327d74, filled in the pre-announced `applicants.jsonl` hash) | `63b5e929e3cd04964ceae67597748f2ada1ee52ff05c1e67f4c144d1a71a5c1b` |
 | `data/stimuli/life_insurance_nhanes/pack.json` (A1.1) | `a4b0f991119cc8e0cfc26e6e17b65297b386390947d2227eaaf73a3cad50f11a` |
 | `grail/jury/continuous.py` (A1 route + A1.1 validity) | `5a909a664e35b477b4fc603367984d6aaff79dac828fd75385812217bba43f12` |
 | `data/records/nhanes/applicants.jsonl` (A1.1) | 0c67759eddddc94983e2cd618c2452a9804022543f9ac84434d0a95f213ce59a: recorded after the import, before signing |
@@ -169,6 +169,18 @@ decisions are closed.
 |---|---|---|---|---|
 | A | | | | |
 | B | | | | |
+
+## Supervisor approval of the insurance run (GOV-01)
+
+| Recorded | Approval | Given by | Form | Covers |
+|---|---|---|---|---|
+| 1 Dec 2026 | OK reported by the author on 1 Dec 2026 | Supervisor — name to be confirmed by the author | To be confirmed (attach the e-mail or meeting note) | The remaining insurance prompts of RQ1–RQ3: fairness, robustness and controls |
+
+Disclosure: before this date only the 608 explanation prompts (transparency, used
+for CAL1) were run, on 26 Nov 2026, after the professor asked on 25 Nov for the
+human-agreement result within a week. No fairness, robustness or control prompt
+has reached a model: `data/processed/runs/insurance/responses.jsonl` holds 608
+transparency answers and nothing else (checked 1 Dec 2026).
 
 ## Signatures
 
