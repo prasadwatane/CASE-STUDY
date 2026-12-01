@@ -170,6 +170,17 @@ decisions are closed.
 | A | | | | |
 | B | | | | |
 
+### Worked examples: decision of 1 December 2026, before any rating
+
+Guideline v2.0 §6 planned to replace its constructed worked examples with real
+items chosen by the arbiter and to re-hash the guideline as v2.1 before
+calibration. This is not done. Calibration and the main study use v2.0 as
+registered (SHA-256 `9550833c16cc38b6fea527dab92eb55f5690e5da8d66ece4cb5ddb1918922584`)
+with its 14 constructed examples, which show E1–E3, C1, C2, C4 and all four note
+codes; the 20 calibration items are real answers in any case, and a v2.1 would
+mean re-exporting every packet and the answer key. The §6 sentence stays in the
+text so that the registered hash remains valid.
+
 ## Supervisor approval of the insurance run (GOV-01)
 
 | Recorded | Approval | Given by | Form | Covers |
